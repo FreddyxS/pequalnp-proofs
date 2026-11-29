@@ -1,6 +1,8 @@
 import PEqualNP.Defs
 
-private def matrixCircuit : PEqualNP.CircuitLowerBounds.Circuit :=
+namespace PEqualNP.Outside.L_meta_67798
+
+def matrixCircuit : PEqualNP.CircuitLowerBounds.Circuit :=
   ⟨[⟨.or, [1, 3]⟩,
     ⟨.or, [0, 5]⟩,
     ⟨.or, [4, 12]⟩,
@@ -18,6 +20,10 @@ private def matrixCircuit : PEqualNP.CircuitLowerBounds.Circuit :=
     ⟨.or, [22, 25]⟩,
     ⟨.or, [23, 26]⟩,
     ⟨.or, [24, 27]⟩], 28⟩
+
+end PEqualNP.Outside.L_meta_67798
+
+open PEqualNP.Outside.L_meta_67798
 
 theorem PEqualNP.Outside.L_meta_67798 : ∃ C : PEqualNP.CircuitLowerBounds.Circuit,
   PEqualNP.MetaComplexity.Monotone2 C ∧
